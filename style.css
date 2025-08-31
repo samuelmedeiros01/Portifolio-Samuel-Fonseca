@@ -1,0 +1,166 @@
+html {
+  scroll-behavior: smooth; /* não sei se funciona em todos navegadores, testar depois */
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f3f0e7;
+  color: #2f2f2f;
+  line-height: 1.55;
+}
+
+.container {
+  width: 92%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+header {
+  background: linear-gradient(140deg, #1e88e5, #0d47a1);
+  color: #fff;
+  padding: 18px 0;
+  box-shadow: 0 3px 7px rgba(0,0,0,0.12);
+  z-index: 100;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+nav {
+  margin-top: 12px;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 9px;
+  border-radius: 6px;
+  /* deixei sem transition aqui, não precisa em tudo */
+}
+
+nav a:hover {
+  background-color: rgba(255,255,255,0.18);
+}
+
+main {
+  padding: 28px 0;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.08);
+  margin-bottom: 26px;
+  overflow: hidden;
+}
+
+.card h2 {
+  background-color: #1976d2;
+  color: #fff;
+  margin: 0;
+  padding: 13px 18px;
+  font-size: 1.4rem;
+}
+
+.content {
+  padding: 18px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.project-card {
+  background-color: #cfe8fc;
+  padding: 14px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease;
+}
+
+.project-card:hover {
+  background-color: #1565c0;
+  color: #fff;
+}
+
+.project-card a {
+  text-decoration: none;
+  color: #333;
+}
+
+.project-card:hover a {
+  color: #fff;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: #0d47a1;
+  font-size: 1.1rem;
+}
+
+.project-card:hover h3 {
+  color: #fff;
+}
+
+form {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #1565c0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #1e88e5;
+  box-shadow: 0 0 0 2px #a5d1f9;
+}
+
+button {
+  background-color: #1e88e5;
+  color: #fff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background-color 0.25s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+footer {
+  background: linear-gradient(135deg, #1976d2, #0d47a1);
+  color: #fff;
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 42px;
+  font-size: 0.9rem;
+}

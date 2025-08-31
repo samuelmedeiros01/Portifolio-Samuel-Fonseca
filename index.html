@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Samuel Medeiros Fonseca</h1>
+            <nav>
+                <a href="#sobre">Sobre mim</a>
+                <a href="#formacao">Formação</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="sobre" class="card">
+            <h2>Sobre mim</h2>
+            <div class="content">
+                <p>Olá! Meu nome é Samuel Medeiros Fonseca. Gosto bastante de tecnologia, música e games. No meu tempo livre costumo praticar musculação, jogar e ouvir música.</p>
+                <p>Como desenvolvedor, busco sempre aprender novas tecnologias e criar soluções que façam a diferença no dia a dia.</p>
+            </div>
+        </section>
+
+        <section id="formacao" class="card">
+            <h2>Formação e Idiomas</h2>
+            <div class="content">
+                <h3>Formação:</h3>
+                <p><strong>Análise e Desenvolvimento de Sistemas (ADS)</strong><br>
+                Abril de 2025 - Outubro de 2027<br>
+                UNINTER Centro Universitário Internacional</p>
+                
+                <h3>Idiomas:</h3>
+                <ul>
+                    <li>Português (nativo)</li>
+                    <li>Inglês (intermediário)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="portfolio" class="card">
+            <h2>Portfólio</h2>
+            <div class="content">
+                <p>Veja alguns projetos que já desenvolvi:</p>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Projeto 1</h3>
+                        <p>Um breve portfólio desenvolvido em HTML, CSS & JS.</p>
+                        <p><a href="https://samuelmedeiros01.github.io/Trabalho-Pr-tico-1/" target="_blank">Abrir projeto</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="card">
+            <h2>Contato</h2>
+            <div class="content">
+                <form>
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                    </div>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 - Desenvolvido por Samuel Medeiros Fonseca</p>
+        </div>
+    </footer>
+</body>
+</html>
